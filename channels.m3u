@@ -3,15 +3,15 @@
 #EXTINF:-1 tvg-id="3023" tvg-name="ТНТ +4" tvg-logo="https://i.imgur.com/T4A6rEI.png" group-title="Федеральные",ТНТ HD (Сибирь +4ч 1080p)
 https://bl.rutube.ru/livestream/f02b63bc8f0ed4dba04bbfce4a1119c5/index.m3u8?s=zW5exdlkr5MXObe4tZUOzQ&e=2094153873&scheme=https
 
-#EXTINF:-1 tvg-name="МУЗ-ТВ" tvg-logo="https://i.imgur.com/BtqrHmz.png" group-title="Музыка",МУЗ-ТВ HD (1080p)
-https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=tXHHhXsNzZfX0Iks8CX9Cg&e=2097151182&scheme=https
+#EXTINF:-1 tvg-name="МУЗ-ТВ" tvg-logo="https://i.imgur.com/BtqrHmz.png" group-title="Музыка",МУЗ-ТВ
+https://streaming.thestream.cyou/live/618-req_offset_28000000-req_window_0-1k_v5.m3u8
 
 #EXTINF:-1 tvg-name="RU.TV" tvg-logo="https://i.imgur.com/Z7HUU7V.png" group-title="Музыка",RU.TV HD (1080p)
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 
 #EXTINF:-1 tvg-name="Europa Plus TV" tvg-logo="https://i.imgur.com/GLc4qrc.png" http-referrer="https://europaplustv.com/" group-title="Музыка",Europa Plus TV HD (1080p)
 #EXTVLCOPT:http-referrer=https://europaplustv.com/
-https://ad-hls-europaplus-ref.cdnvideo.ru/europaplus/eurptv2_site.smil/playlist.m3u8?zoid=srw2
+https://ad-hls-europaplus-ref.cdnvideo.ru/europaplus/eurptv2_site.smil/playlist.m3u8?zoid=srw2|Referer=https://europaplustv.com/
 
 #EXTINF:-1 tvg-name="MTV Live HD" tvg-logo="https://i.imgur.com/3UByLqb.png" group-title="Музыка",MTV Live HD (1080p)
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
